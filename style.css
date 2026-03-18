@@ -14,9 +14,18 @@ h2{
 }
 
 p{
-  font-size: 10pt;
+  font-size: 12pt;
   color: #666;
+  line-height: 2;
 }
+
+.text{
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  
+}
+
 
 header{
   background-color: #0073e6;
@@ -28,7 +37,7 @@ header{
 }
 
 div{
-  background-color: aqua;
+  background-color: #fff;
   border-radius: 0.5em;
   padding: 0.15em;
 }
@@ -36,8 +45,8 @@ div{
 body{
   color: #222;
   margin: 0 auto;
-  background-color: darkgreen;
-  padding: 1rem 5rem;
+  background-color: #f9f9f9;
+  padding: 1rem 12rem;
   display: flex;
   flex-direction: column;
 
@@ -52,11 +61,13 @@ img{
 section{
   margin: 0 2em;
   padding: 1.25em 2em;
+  border-bottom:  1px solid #ddd;
 }
 
 .card{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 .card-item{
@@ -64,8 +75,9 @@ section{
 }
 
 article{
-  background-color: #ffd1d1;
+  background-color: #f4f4f4;
   padding: 1em;
+  border-bottom: 1px solid #ddd;
 }
 
 .poloska{
